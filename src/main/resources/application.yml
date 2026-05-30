@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: mi-app
+
+unidigital:
+  base-url: https://qa.unidigital.global/digitalinvoice-core
+  username: dimanpro_api@unidigital.global
+  password: gu8Ded52.h907#49#m.df
